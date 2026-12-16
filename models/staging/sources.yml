@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: jbhifi_raw
+    schema: staging
+    tables:
+      - name: jbhifi_sales_raw
